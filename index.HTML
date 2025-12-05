@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>富足退休．財富傳承</title>
+    <style>
+        /* 全局設定 - 針對長者優化 */
+        :root {
+            /* 背景改為更沉穩的深藍金色系，增加信任感 */
+            --bg-gradient: linear-gradient(135deg, #020617 0%, #172554 50%, #1e1b4b 100%);
+            --glass-bg: rgba(255, 255, 255, 0.1); /* 增加不透明度，提升文字清晰度 */
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --text-main: #ffffff; /* 純白文字，最高對比 */
+            --text-secondary: #e2e8f0; /* 淺灰改為亮灰 */
+            --accent-gold: #fcd34d; /* 溫暖的金色，象徵財富與尊貴 */
+            --accent-blue: #60a5fa;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* 使用系統預設字體，確保支援度與清晰度 */
+            font-family: -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", "Heiti TC", sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-main);
+            line-height: 1.8; /* 加大行距，閱讀不吃力 */
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: hidden;
+            font-size: 18px; /* 基礎字體加大 */
+        }
+
+        /* 背景裝飾 (維持液態質感，但降低干擾) */
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(90px);
+            z-index: -1;
+            opacity: 0.5;
+        }
+        .orb-1 {
+            width: 300px;
+            height: 300px;
+            background: #4338ca;
+            top: 0;
+            left: -50px;
+        }
+        .orb-2 {
+            width: 350px;
+            height: 350px;
+            background: #0f766e;
+            bottom: 0;
+            right: -50px;
+            opacity: 0.3;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* 卡片樣式 - 增強對比 */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 2px solid var(--glass-border); /* 邊框加粗 */
+            border-radius: 24px;
+            padding: 30px 24px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        /* 字體排版優化 */
+        h1 {
+            font-size: 32px; /* 標題特大 */
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-align: center;
+            color: #fff;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        
+        h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: var(--accent-gold); /* 金色標題 */
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 18px;
+            color: #fff;
+        }
+
+        strong {
+            color: var(--accent-gold);
+            font-weight: 700;
+        }
+
+        /* 比較區塊 - 改為條列式，更直觀 */
+        .option-block {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 16px;
+            padding: 20px;
+            margin-top: 15px;
+        }
+        
+        .option-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+        
+        .badge-safe { background: #3b82f6; color: white; }
+        .badge-growth { background: #f59e0b; color: black; font-weight:bold; }
+
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* 按鈕樣式 - 加大更好按 */
+        .cta-button {
+            display: block;
+            width: 100%;
+            padding: 20px;
+            margin-top: 30px;
+            background: linear-gradient(to right, #d97706, #f59e0b); /* 金橘色系 */
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 16px;
+            font-size: 20px;
+            font-weight: bold;
+            box-shadow: 0 4px 20px rgba(245, 158, 11, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 14px;
+            color: rgba(255,255,255,0.6);
+            margin-top: 40px;
+            padding-bottom: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="container">
+        
+        <header style="margin-top: 40px; margin-bottom: 30px;">
+            <h1>富足退休<br>財富傳承</h1>
+            <p style="text-align: center; color: #cbd5e1; font-size: 16px;">
+                2025.12.06 | 專屬您的資產規劃建議
+            </p>
+        </header>
+
+        <section class="glass-card">
+            <h2>🌍 市場環境正在改變</h2>
+            <p>隨著美國利率即將調整，您的資產配置也需要跟著保護。現在正是檢視<strong>「養老金」</strong>與<strong>「傳承金」</strong>分配最好的時機。</p>
+        </section>
+
+        <section class="glass-card">
+            <h2>💰 您有兩種安心選擇</h2>
+            <p>根據您的資金用途，我們可以這樣規劃：</p>
+            
+            <div class="option-block">
+                <div class="option-title" style="color:#60a5fa">
+                    1. 傳統債券
+                    <span class="badge badge-safe">穩領利息</span>
+                </div>
+                <ul>
+                    <li>適合：<strong>每年需要現金</strong>當生活費的資金。</li>
+                    <li>特點：固定領息，像房租一樣穩定。</li>
+                    <li>注意：每年的利息收入需計入海外所得。</li>
+                </ul>
+            </div>
+
+            <div class="option-block" style="border: 2px solid rgba(245, 158, 11, 0.5);">
+                <div class="option-title" style="color:#fcd34d">
+                    2. 私募基金 (PE)
+                    <span class="badge badge-growth">資產增值</span>
+                </div>
+                <ul>
+                    <li>適合：<strong>暫時用不到、想留給子孫</strong>的資金。</li>
+                    <li>特點：追求長期資產翻倍，不只是領利息。</li>
+                    <li><strong>優勢：</strong>投資期間沒有稅務困擾，方便未來做傳承規劃。</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="glass-card">
+            <h2>💡 給您的建議</h2>
+            <p>如果您的生活費已經足夠，建議配置部分資金在<strong>私募基金</strong>。</p>
+            <p>這樣不僅能參與世界級企業的成長，更能利用<strong>「稅務遞延」</strong>的效果，把最完整的財富，在最合適的時間交給下一代。</p>
+        </section>
+
+        <a href="#" class="cta-button">
+            📞 預約一對一諮詢
+        </a>
+
+        <div class="footer">
+            &copy; 2025 專屬理財規劃
+        </div>
+    </div>
+
+</body>
+</html>
